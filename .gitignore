@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*.local
+# Local-mode data written by the admin panel during development
+data/content.local.json
+data/leads.local.json
+public/uploads/
+*.tsbuildinfo
